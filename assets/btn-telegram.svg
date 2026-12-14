@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123.4" height="34" viewBox="0 0 123.4 34" role="img" aria-label="telegram">
+<style>
+.m{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-weight:600}
+.out{fill:none;stroke:#8f8b82;stroke-opacity:.6}
+.fill{fill:#39ff14}
+.t{fill:#e8e4da}
+.mono,.monos{fill:#e8e4da;color:#e8e4da}
+.dk{fill:#e8e4da}
+.c-tg{fill:#26A5E4}.c-dc{fill:#5865F2}.c-cf{fill:#FFDD00}
+@media (prefers-color-scheme:light){
+.out{stroke:#57606a;stroke-opacity:.7}
+.t{fill:#1f2328}
+.mono,.monos{fill:#1f2328;color:#1f2328}
+.dk{fill:#1f2328}
+.c-cf{fill:#b58900}
+}
+</style>
+<rect x="0.75" y="0.75" width="121.9" height="32.5" rx="16.25" class="out" stroke-width="1.5"/>
+<g transform="translate(18,9.0) scale(0.6666666666666666)"><path class="c-tg" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></g><text x="43" y="21.6" class="m t" font-size="13" textLength="62.4" lengthAdjust="spacingAndGlyphs">telegram</text>
+</svg>

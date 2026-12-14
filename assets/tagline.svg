@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="32" viewBox="0 0 600 32" role="img" aria-label="I map what is exposed. I write up what is broken. I build AI tools that help people defend.">
+<style>
+.m{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.l0{opacity:0;animation:k0 12s infinite}
+@keyframes k0{0%,0.00%{opacity:0;clip-path:inset(0 50% 0 50%)}4.00%{opacity:1;clip-path:inset(0 0 0 0)}29.33%{opacity:1;clip-path:inset(0 0 0 0)}33.33%,100%{opacity:0;clip-path:inset(0 50% 0 50%)}}
+.l1{opacity:0;animation:k1 12s infinite}
+@keyframes k1{0%,33.33%{opacity:0;clip-path:inset(0 50% 0 50%)}37.33%{opacity:1;clip-path:inset(0 0 0 0)}62.67%{opacity:1;clip-path:inset(0 0 0 0)}66.67%,100%{opacity:0;clip-path:inset(0 50% 0 50%)}}
+.l2{opacity:0;animation:k2 12s infinite}
+@keyframes k2{0%,66.67%{opacity:0;clip-path:inset(0 50% 0 50%)}70.67%{opacity:1;clip-path:inset(0 0 0 0)}96.00%{opacity:1;clip-path:inset(0 0 0 0)}100.00%,100%{opacity:0;clip-path:inset(0 50% 0 50%)}}
+@media (prefers-reduced-motion:reduce){.l0,.l1,.l2{animation:none;opacity:0}.l0{opacity:1;clip-path:none}}
+</style>
+<g class="l0"><text x="300" y="21" text-anchor="middle" class="m" font-size="16" fill="#39ff14">I map what is exposed.</text></g>
+<g class="l1"><text x="300" y="21" text-anchor="middle" class="m" font-size="16" fill="#39ff14">I write up what is broken.</text></g>
+<g class="l2"><text x="300" y="21" text-anchor="middle" class="m" font-size="16" fill="#39ff14">I build AI tools that help people defend.</text></g>
+</svg>

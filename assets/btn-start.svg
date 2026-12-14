@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192.0" height="34" viewBox="0 0 192.0 34" role="img" aria-label="start here: module 1">
+<style>
+.m{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-weight:600}
+.out{fill:none;stroke:#8f8b82;stroke-opacity:.6}
+.fill{fill:#39ff14}
+.t{fill:#0b0b0c}
+.mono,.monos{fill:#e8e4da;color:#e8e4da}
+.dk{fill:#0b0b0c}
+.c-tg{fill:#26A5E4}.c-dc{fill:#5865F2}.c-cf{fill:#FFDD00}
+@media (prefers-color-scheme:light){
+.out{stroke:#57606a;stroke-opacity:.7}
+.t{fill:#0b0b0c}
+.mono,.monos{fill:#1f2328;color:#1f2328}
+.dk{fill:#0b0b0c}
+.c-cf{fill:#b58900}
+}
+</style>
+<rect x="0.75" y="0.75" width="190.5" height="32.5" rx="16.25" class="fill" stroke-width="1.5"/>
+<text x="18" y="21.6" class="m t" font-size="13" textLength="156.0" lengthAdjust="spacingAndGlyphs">start here: module 1</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184.2" height="34" viewBox="0 0 184.2 34" role="img" aria-label="printable checklist">
+<style>
+.m{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-weight:600}
+.out{fill:none;stroke:#8f8b82;stroke-opacity:.6}
+.fill{fill:#39ff14}
+.t{fill:#e8e4da}
+.mono,.monos{fill:#e8e4da;color:#e8e4da}
+.dk{fill:#e8e4da}
+.c-tg{fill:#26A5E4}.c-dc{fill:#5865F2}.c-cf{fill:#FFDD00}
+@media (prefers-color-scheme:light){
+.out{stroke:#57606a;stroke-opacity:.7}
+.t{fill:#1f2328}
+.mono,.monos{fill:#1f2328;color:#1f2328}
+.dk{fill:#1f2328}
+.c-cf{fill:#b58900}
+}
+</style>
+<rect x="0.75" y="0.75" width="182.7" height="32.5" rx="16.25" class="out" stroke-width="1.5"/>
+<text x="18" y="21.6" class="m t" font-size="13" textLength="148.2" lengthAdjust="spacingAndGlyphs">printable checklist</text>
+</svg>

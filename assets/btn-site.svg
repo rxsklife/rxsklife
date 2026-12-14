@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131.2" height="34" viewBox="0 0 131.2 34" role="img" aria-label="rxsk.life">
+<style>
+.m{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-weight:600}
+.out{fill:none;stroke:#8f8b82;stroke-opacity:.6}
+.fill{fill:#39ff14}
+.t{fill:#e8e4da}
+.mono,.monos{fill:#e8e4da;color:#e8e4da}
+.dk{fill:#e8e4da}
+.c-tg{fill:#26A5E4}.c-dc{fill:#5865F2}.c-cf{fill:#FFDD00}
+@media (prefers-color-scheme:light){
+.out{stroke:#57606a;stroke-opacity:.7}
+.t{fill:#1f2328}
+.mono,.monos{fill:#1f2328;color:#1f2328}
+.dk{fill:#1f2328}
+.c-cf{fill:#b58900}
+}
+</style>
+<rect x="0.75" y="0.75" width="129.7" height="32.5" rx="16.25" class="out" stroke-width="1.5"/>
+<g transform="translate(18,9.0) scale(0.3333333333333333)"><path d="M24 24L4.95 13.00A22 22 0 0 1 43.05 13.00Z" fill="#DB4437"/><path d="M24 24L43.05 13.00A22 22 0 0 1 24.00 46.00Z" fill="#F4B400"/><path d="M24 24L24.00 46.00A22 22 0 0 1 4.95 13.00Z" fill="#0F9D58"/><circle cx="24" cy="24" r="10.5" fill="#fff"/><circle cx="24" cy="24" r="8" fill="#4285F4"/></g><text x="43" y="21.6" class="m t" font-size="13" textLength="70.2" lengthAdjust="spacingAndGlyphs">rxsk.life</text>
+</svg>
