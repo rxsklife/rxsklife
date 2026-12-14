@@ -105,10 +105,10 @@ An open-source public map of license plate reader cameras that governments have 
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rxsklife&show_icons=true&hide_title=false&count_private=false&bg_color=0b0b0c&text_color=e8e4da&title_color=39ff14&icon_color=39ff14&border_color=2a2a2e&hide_border=false&border_radius=12">
-<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxsklife&layout=compact&langs_count=4&bg_color=0b0b0c&text_color=e8e4da&title_color=39ff14&icon_color=39ff14&border_color=2a2a2e&hide_border=false&border_radius=12">
+<img src="assets/stats.svg" alt="GitHub stats: total stars, commits, pull requests, issues and public repos" width="396">
+<img src="assets/langs.svg" alt="Most used languages" width="396">
 
-<img alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rxsklife&background=0b0b0c&ring=39ff14&fire=39ff14&currStreakNum=e8e4da&sideNums=e8e4da&currStreakLabel=39ff14&sideLabels=8f8b82&dates=8f8b82&stroke=2a2a2e&border_radius=12">
+<img src="assets/streak.svg" alt="Contribution streak" width="800">
 
 </div>
 
@@ -117,7 +117,5 @@ An open-source public map of license plate reader cameras that governments have 
 <div align="center">
 
 Telegram [`@rxsklife`](https://t.me/rxsklife) &nbsp;|&nbsp; Twitter [`@rxsklife`](https://twitter.com/rxsklife) &nbsp;|&nbsp; Mail [`contact@rxsk.life`](mailto:contact@rxsk.life)
-
-<a href="https://rxsk.life"><code>guest@rxsk.life:~$</code></a><img src="assets/caret.svg" alt="" height="18">
 
 </div>
