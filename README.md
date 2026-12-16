@@ -108,7 +108,7 @@ An open-source public map of license plate reader cameras that governments have 
 <img src="assets/stats.svg" alt="GitHub stats: total stars, commits, pull requests, issues and public repos" width="396">
 <img src="assets/langs.svg" alt="Most used languages" width="396">
 
-<img src="assets/streak.svg" alt="Contribution streak" width="800">
+<img src="assets/activity.svg" alt="Commit activity calendar for the last 90 days" width="800">
 
 </div>
 

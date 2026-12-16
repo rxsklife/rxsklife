@@ -31,14 +31,6 @@ LANG_COLORS = {
 }
 FALLBACK = ["#2dd4bf", "#ec4899", "#f97316", "#84cc16", "#06b6d4"]
 
-STREAK_STATES = [
-    (30, "#f85149", "on fire"),
-    (10, "#39ff14", "on a roll"),
-    (1, "#f5c518", "warming up"),
-    (0, "#58a6ff", "frozen"),
-]
-
-
 def get(url, accept="application/vnd.github+json"):
     headers = {"User-Agent": "profile-cards", "Accept": accept}
     if TOKEN and "api.github.com" in url:
@@ -73,38 +65,7 @@ def fetch_stats():
 def fetch_days():
     data = get(f"https://github-contributions-api.jogruber.de/v4/{USER}?y=all")
     days = sorted(data["contributions"], key=lambda d: d["date"])
-    return [(datetime.date.fromisoformat(d["date"]), d["count"]) for d in days]
-
-
-def streaks(days, today):
-    days = [d for d in days if d[0] <= today]
-    longest = (0, None, None)
-    run = 0
-    start = None
-    for date, count in days:
-        if count > 0:
-            if run == 0:
-                start = date
-            run += 1
-            if run > longest[0]:
-                longest = (run, start, date)
-        else:
-            run = 0
-    current = (0, None, None)
-    idx = len(days) - 1
-    if idx >= 0 and days[idx][1] == 0:
-        idx -= 1
-    end = days[idx][0] if idx >= 0 else None
-    n = 0
-    while idx >= 0 and days[idx][1] > 0:
-        n += 1
-        start = days[idx][0]
-        idx -= 1
-    if n:
-        current = (n, start, end)
-    total = sum(c for _, c in days)
-    first = next((d for d, c in days if c > 0), None)
-    return current, longest, total, first
+    return [(datetime.date.fromisoformat(d["date"]), d["count"], d["level"]) for d in days]
 
 
 def fmt(n):
@@ -173,45 +134,44 @@ def lang_card(langs):
     return frame(w, h, body, "Most used languages")
 
 
-def snowflake(cx, cy, color):
-    parts = ""
-    for a in (0, 60, 120):
-        parts += f'<line x1="{cx}" y1="{cy - 9}" x2="{cx}" y2="{cy + 9}" transform="rotate({a} {cx} {cy})"/>'
-    return f'<g stroke="{color}" stroke-width="2" stroke-linecap="round">{parts}</g>'
+LEVEL_FILLS = ["#1c1c1f", "#1d5a2c", "#2f9e3a", "#55d64f", "#39ff14"]
 
 
-def streak_card(days, today):
-    current, longest, total, first = streaks(days, today)
-    n = current[0]
-    color, label = next((c, l) for t, c, l in STREAK_STATES if n >= t)
-    w, h = 800, 170
-    third = w / 3
-    body = ""
-    body += f'<line x1="{third}" y1="28" x2="{third}" y2="{h - 28}" stroke="{BORDER}"/>\n'
-    body += f'<line x1="{2 * third}" y1="28" x2="{2 * third}" y2="{h - 28}" stroke="{BORDER}"/>\n'
-    c1 = third / 2
-    body += f'<text x="{c1}" y="78" {FONT} font-size="34" font-weight="700" text-anchor="middle">{fmt(total)}</text>\n'
-    body += f'<text x="{c1}" y="104" {FONT} font-size="13" text-anchor="middle">total contributions</text>\n'
-    if first:
-        body += f'<text class="d" x="{c1}" y="126" {FONT} font-size="11" text-anchor="middle">{short(first)} {first.year} to present</text>\n'
-    c2 = w / 2
-    body += f'<circle cx="{c2}" cy="68" r="42" fill="none" stroke="{color}" stroke-width="5"/>\n'
-    body += f'<text x="{c2}" y="78" {FONT} font-size="30" font-weight="700" text-anchor="middle">{n}</text>\n'
-    if n == 0:
-        body += snowflake(c2, 18, color)
-    else:
-        body += f'<g transform="translate({c2 - 10},{8}) scale(1.25)" fill="{color}"><path d="{ICONS["flame"][0]}" fill-rule="evenodd"/></g>'
-    body += f'<text x="{c2}" y="136" {FONT} font-size="13" font-weight="700" text-anchor="middle" fill="{color}" style="fill:{color}">current streak: {label}</text>\n'
-    if current[1]:
-        body += f'<text class="d" x="{c2}" y="154" {FONT} font-size="11" text-anchor="middle">{short(current[1])} to {short(current[2])}</text>\n'
-    else:
-        body += f'<text class="d" x="{c2}" y="154" {FONT} font-size="11" text-anchor="middle">start one today</text>\n'
-    c3 = 2 * third + third / 2
-    body += f'<text x="{c3}" y="78" {FONT} font-size="34" font-weight="700" text-anchor="middle">{longest[0]}</text>\n'
-    body += f'<text x="{c3}" y="104" {FONT} font-size="13" text-anchor="middle">longest streak</text>\n'
-    if longest[1]:
-        body += f'<text class="d" x="{c3}" y="126" {FONT} font-size="11" text-anchor="middle">{short(longest[1])} {longest[1].year} to {short(longest[2])} {longest[2].year}</text>\n'
-    return frame(w, h, body, f"Contribution streak: {n} days, {label}")
+def activity_card(days, today, span=90, rows=5):
+    start = today - datetime.timedelta(days=span - 1)
+    window = [d for d in days if start <= d[0] <= today]
+    total = sum(c for _, c, _ in window)
+    active = sum(1 for _, c, _ in window if c > 0)
+    cols = -(-span // rows)
+    cell, gap = 22, 6
+    step = cell + gap
+    grid_w = cols * step - gap
+    w = 800
+    left = (w - grid_w) / 2
+    top = 74
+    h = top + rows * step - gap + 62
+    body = f'<text x="{w / 2}" y="34" {FONT} font-size="15" font-weight="700" text-anchor="middle">commit activity, last {span} days</text>\n'
+    last_month = None
+    for n, (date, count, level) in enumerate(window):
+        col, row = divmod(n, rows)
+        x = left + col * step
+        y = top + row * step
+        if row == 0 and date.month != last_month:
+            body += f'<text class="d" x="{x:.1f}" y="{top - 10}" {FONT} font-size="11">{date.strftime("%b")}</text>\n'
+            last_month = date.month
+        plural = "contribution" if count == 1 else "contributions"
+        body += (
+            f'<rect x="{x:.1f}" y="{y}" width="{cell}" height="{cell}" rx="4" fill="{LEVEL_FILLS[min(level, 4)]}">'
+            f"<title>{count} {plural} on {short(date)}</title></rect>\n"
+        )
+    foot = top + rows * step - gap + 30
+    body += f'<text x="{w / 2}" y="{foot}" {FONT} font-size="13" font-weight="700" text-anchor="middle">{fmt(total)} contributions on {active} active days</text>\n'
+    lx = w / 2 - 70
+    body += f'<text class="d" x="{lx - 8}" y="{foot + 22}" {FONT} font-size="11" text-anchor="end">less</text>'
+    for i, fill in enumerate(LEVEL_FILLS):
+        body += f'<rect x="{lx + i * 18}" y="{foot + 11}" width="13" height="13" rx="3" fill="{fill}"/>'
+    body += f'<text class="d" x="{lx + 5 * 18 + 4}" y="{foot + 22}" {FONT} font-size="11">more</text>\n'
+    return frame(w, h, body, f"Contribution activity for the last {span} days: {total} contributions")
 
 
 def main():
@@ -222,12 +182,11 @@ def main():
     for name, svg in (
         ("stats.svg", stats_card(s)),
         ("langs.svg", lang_card(s["langs"])),
-        ("streak.svg", streak_card(days, today)),
+        ("activity.svg", activity_card(days, today)),
     ):
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(svg)
-    cur = streaks(days, today)[0][0]
-    print("stars", s["stars"], "commits", s["commits"], "prs", s["prs"], "issues", s["issues"], "repos", s["repos"], "streak", cur)
+    print("stars", s["stars"], "commits", s["commits"], "prs", s["prs"], "issues", s["issues"], "repos", s["repos"])
 
 
 if __name__ == "__main__":
