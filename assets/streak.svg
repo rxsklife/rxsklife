@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-label="Contribution streak: 5 days, warming up">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-label="Contribution streak: 0 days, frozen">
 <style>text{fill:#e8e4da}.d{fill:#8f8b82}</style>
 <rect x="0.75" y="0.75" width="798.5" height="168.5" rx="12" fill="#0b0b0c" stroke="#2a2a2e" stroke-width="1.5"/>
 <line x1="266.6666666666667" y1="28" x2="266.6666666666667" y2="142" stroke="#2a2a2e"/>
 <line x1="533.3333333333334" y1="28" x2="533.3333333333334" y2="142" stroke="#2a2a2e"/>
-<text x="133.33333333333334" y="78" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="34" font-weight="700" text-anchor="middle">263</text>
+<text x="133.33333333333334" y="78" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="34" font-weight="700" text-anchor="middle">264</text>
 <text x="133.33333333333334" y="104" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" text-anchor="middle">total contributions</text>
 <text class="d" x="133.33333333333334" y="126" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="middle">Mar 21 2023 to present</text>
-<circle cx="400.0" cy="68" r="42" fill="none" stroke="#f5c518" stroke-width="5"/>
-<text x="400.0" y="78" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="30" font-weight="700" text-anchor="middle">5</text>
-<g transform="translate(390.0,8) scale(1.25)" fill="#f5c518"><path d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.376-.308.862 0 1.035.454C4.46 8.487 5.581 8.419 6 8c.282-.282.341-.811-.003-1.5C4.34 3.187 7.035.75 8.77.146c.39-.137.726.194.763.607ZM7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.79 2.79 0 0 1-1.436-.874A3.198 3.198 0 0 0 3 10c0 2.53 2.164 4.5 4.998 4.5Z" fill-rule="evenodd"/></g><text x="400.0" y="136" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle" fill="#f5c518" style="fill:#f5c518">current streak: warming up</text>
-<text class="d" x="400.0" y="154" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="middle">Dec 10 to Dec 14</text>
+<circle cx="400.0" cy="68" r="42" fill="none" stroke="#58a6ff" stroke-width="5"/>
+<text x="400.0" y="78" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<g stroke="#58a6ff" stroke-width="2" stroke-linecap="round"><line x1="400.0" y1="9" x2="400.0" y2="27" transform="rotate(0 400.0 18)"/><line x1="400.0" y1="9" x2="400.0" y2="27" transform="rotate(60 400.0 18)"/><line x1="400.0" y1="9" x2="400.0" y2="27" transform="rotate(120 400.0 18)"/></g><text x="400.0" y="136" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle" fill="#58a6ff" style="fill:#58a6ff">current streak: frozen</text>
+<text class="d" x="400.0" y="154" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="middle">start one today</text>
 <text x="666.6666666666667" y="78" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="34" font-weight="700" text-anchor="middle">5</text>
 <text x="666.6666666666667" y="104" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" text-anchor="middle">longest streak</text>
 <text class="d" x="666.6666666666667" y="126" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="middle">Aug 11 2026 to Aug 15 2026</text>
