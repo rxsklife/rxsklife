@@ -4,20 +4,20 @@
 <text x="24" y="36" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="700">most used languages</text>
 <clipPath id="bar"><rect x="24" y="52" width="348" height="10" rx="5"/></clipPath>
 <rect x="24" y="52" width="348" height="10" rx="5" fill="#2a2a2e"/>
-<g clip-path="url(#bar)"><rect x="24.00" y="52" width="164.84" height="10" fill="#f5d142"/><rect x="190.34" y="52" width="146.87" height="10" fill="#3178c6"/><rect x="338.71" y="52" width="16.45" height="10" fill="#f08c3a"/><rect x="356.67" y="52" width="12.48" height="10" fill="#a371f7"/><rect x="370.65" y="52" width="1.00" height="10" fill="#39ff14"/></g>
+<g clip-path="url(#bar)"><rect x="24.00" y="52" width="163.86" height="10" fill="#f5d142"/><rect x="189.36" y="52" width="145.99" height="10" fill="#3178c6"/><rect x="336.84" y="52" width="17.21" height="10" fill="#f08c3a"/><rect x="355.56" y="52" width="12.40" height="10" fill="#a371f7"/><rect x="369.46" y="52" width="1.00" height="10" fill="#39ff14"/></g>
 <circle cx="31" cy="86" r="5" fill="#f5d142"/>
 <text x="46" y="90" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">Python</text>
-<text x="372" y="90" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">47.8%</text>
+<text x="372" y="90" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">47.5%</text>
 <circle cx="31" cy="106" r="5" fill="#3178c6"/>
 <text x="46" y="110" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">TypeScript</text>
-<text x="372" y="110" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">42.6%</text>
+<text x="372" y="110" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">42.4%</text>
 <circle cx="31" cy="126" r="5" fill="#f08c3a"/>
 <text x="46" y="130" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">JavaScript</text>
-<text x="372" y="130" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">5.2%</text>
+<text x="372" y="130" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">5.4%</text>
 <circle cx="31" cy="146" r="5" fill="#a371f7"/>
 <text x="46" y="150" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">CSS</text>
 <text x="372" y="150" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">4.0%</text>
 <circle cx="31" cy="166" r="5" fill="#39ff14"/>
 <text x="46" y="170" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">Shell</text>
-<text x="372" y="170" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">0.3%</text>
+<text x="372" y="170" font-family="'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">0.7%</text>
 </svg>
